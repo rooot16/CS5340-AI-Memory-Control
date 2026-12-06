@@ -1,4 +1,4 @@
-# AI Memory Control — Gemini v2.0 (Automatic Memory Summarization)
+# AI Memory Control: Gemini v2.0 (Automatic Memory Summarization)
 
 A lightweight CS5340 HCI A/B web prototype built with **plain HTML, CSS, JavaScript, and Node.js**. No npm packages or database are required. Both versions use Google Gemini to answer questions and automatically summarize suitable user-stated information into durable browser-local memory.
 
